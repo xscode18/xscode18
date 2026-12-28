@@ -14,6 +14,6 @@ A life-sim race through modern adulthood for 1 to 4 players on one computer, wit
 
 [![Play Sendy](sendy.png)](https://sendygame.vercel.app)
 
-A house-party board game for up to 16 players. One phone, pass and play.
+A 3D house-party board game for up to 16 players. One phone, pass and play.
 
 **[▶ Play Sendy](https://sendygame.vercel.app)** · [Code](https://github.com/xscode18/spendy-v2)
